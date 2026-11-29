@@ -33,6 +33,12 @@ export const MENU = [
         1
       ],
       [
+        "Butter Milk",
+        "Per glass",
+        20,
+        1
+      ],
+      [
         "Biscuit",
         "Per pack (On MRP)",
         30,
@@ -315,7 +321,7 @@ export const MENU = [
       [
         "Margherita Pizza",
         "Classic tomato & cheese pizza",
-        109,
+        149,
         1
       ],
       [
@@ -333,13 +339,13 @@ export const MENU = [
       [
         "Four Cheese Pizza",
         "Loaded four cheese pizza",
-        199,
+        291,
         1
       ],
       [
         "Paneer BBQ Pizza",
         "Smoky BBQ paneer pizza",
-        199,
+        291,
         1
       ]
     ]
