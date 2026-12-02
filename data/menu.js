@@ -33,12 +33,6 @@ export const MENU = [
         1
       ],
       [
-        "Butter Milk",
-        "Per glass",
-        20,
-        1
-      ],
-      [
         "Biscuit",
         "Per pack (On MRP)",
         30,
@@ -104,6 +98,62 @@ export const MENU = [
         "American Ice Tea",
         "Per glass",
         130,
+        1
+      ]
+    ]
+  },
+  {
+    "cat": "Breakfast",
+    "section": "breakfast",
+    "ico": "\ud83c\udf73",
+    "note": "@ Per Plate",
+    "items": [
+      [
+        "Poha",
+        "Per plate",
+        60,
+        1
+      ],
+      [
+        "Sp. Kachori",
+        "Per plate",
+        40,
+        1
+      ],
+      [
+        "Sp. Samosa",
+        "Per plate",
+        40,
+        1
+      ],
+      [
+        "Khaman",
+        "Per plate",
+        50,
+        1
+      ],
+      [
+        "Dhokla",
+        "Per plate",
+        50,
+        1
+      ],
+      [
+        "Aloo Paratha With Curd",
+        "Per plate",
+        170,
+        1
+      ],
+      [
+        "Sp. Pakoda Bun",
+        "Per plate",
+        70,
+        1
+      ],
+      [
+        "Sp. Dal Pakwan",
+        "Per plate",
+        80,
         1
       ]
     ]
@@ -410,6 +460,20 @@ export const MENU = [
         "Peri Peri Pasta",
         "Spicy peri peri pasta \ud83c\udf36\ufe0f",
         169,
+        1
+      ]
+    ]
+  },
+  {
+    "cat": "Dinner Beverages",
+    "section": "main",
+    "ico": "\u2615",
+    "note": "@ Serving",
+    "items": [
+      [
+        "Butter Milk",
+        "Per glass",
+        40,
         1
       ]
     ]
