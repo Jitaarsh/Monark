@@ -5,7 +5,7 @@ import { MENU } from '@/data/menu';
 import OrderSheet from '@/components/OrderSheet';
 
 type CartItem = { name: string; price: number };
-type MenuItemTuple = [string, string, number, number, string[]?];
+type MenuItemTuple = [string, string, number, number, string[]?, Record<string, number>?];
 type SectionType = 'breakfast' | 'fastfood' | 'main';
 
 export default function Home() {
@@ -44,11 +44,13 @@ export default function Home() {
         const id = `${ci}-${ii}`;
         const opts = (it as MenuItemTuple)[4];
         let name = it[0] as string;
+        let price = it[2] as number;
         if (opts && opts.length > 0) {
           const chosen = selectedOptions[id] || opts[0];
           name = `${it[0]} (${chosen})`;
+          price = (it as MenuItemTuple)[5]?.[chosen] ?? price;
         }
-        map[id] = { name, price: it[2] as number };
+        map[id] = { name, price };
       })
     );
     return map;
@@ -210,6 +212,9 @@ export default function Home() {
     const options = it[4];
     const hasOptions = Array.isArray(options) && options.length > 0;
     const currentOption = selectedOptions[id] || (hasOptions ? options[0] : null);
+    const displayPrice = (hasOptions && currentOption
+      ? it[5]?.[currentOption]
+      : undefined) ?? it[2];
 
     const toggleSelect = () => {
       if (selected) {
@@ -241,7 +246,7 @@ export default function Home() {
               {it[0]}
             </div>
             {it[1] ? <div className="ds">{it[1]}</div> : null}
-            <div className="pr">{it[2]}</div>
+            <div className="pr">{displayPrice}</div>
           </div>
           <div className="side">
             <input

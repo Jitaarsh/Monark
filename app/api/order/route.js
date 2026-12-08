@@ -2,6 +2,16 @@ import { NextResponse } from 'next/server';
 import { MENU } from '@/data/menu';
 import { sendTelegramMessage } from '@/lib/telegram';
 
+function getItemPrice(raw, name) {
+  const options = raw[4];
+  if (Array.isArray(options)) {
+    const option = options.find(candidate => name === `${raw[0]} (${candidate})`);
+    const optionPrice = option && raw[5]?.[option];
+    if (typeof optionPrice === 'number') return optionPrice;
+  }
+  return raw[2];
+}
+
 export async function POST(req) {
   let body;
   try {
@@ -33,7 +43,7 @@ export async function POST(req) {
       const raw = cat?.items?.[Number(iiStr)];
       if (cat && raw) {
         info = {
-          price: raw[2],
+          price: getItemPrice(raw, item.name),
           section: cat.section || 'main',
           catName: cat.cat
         };
@@ -47,7 +57,7 @@ export async function POST(req) {
         const found = cat.items.find(it => it[0] === item.name || it[0] === baseName);
         if (found) {
           info = {
-            price: found[2],
+            price: getItemPrice(found, item.name),
             section: cat.section || 'main',
             catName: cat.cat
           };

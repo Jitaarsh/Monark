@@ -81,24 +81,6 @@ export const MENU = [
           "Sweet",
           "Salted"
         ]
-      ],
-      [
-        "Cold Coffee",
-        "Per glass",
-        130,
-        1
-      ],
-      [
-        "Lemon Ice Tea",
-        "Per glass",
-        130,
-        1
-      ],
-      [
-        "American Ice Tea",
-        "Per glass",
-        130,
-        1
       ]
     ]
   },
@@ -321,13 +303,13 @@ export const MENU = [
       [
         "Lemon Ice Tea",
         "Chilled lemon infused ice tea",
-        99,
+        130,
         1
       ],
       [
         "American Ice Tea",
         "Classic American style ice tea",
-        99,
+        130,
         1
       ]
     ]
@@ -340,7 +322,7 @@ export const MENU = [
       [
         "Cold Coffee",
         "Chilled blended cold coffee",
-        99,
+        130,
         1
       ],
       [
@@ -551,22 +533,28 @@ export const MENU = [
       [
         "Plain / Bt. Chapati",
         "Per piece",
-        30,
+        25,
         1,
         [
           "Plain",
           "Butter"
-        ]
+        ],
+        {
+          "Butter": 30
+        }
       ],
       [
         "Plain / Bt. Tandoori Roti",
         "Per piece",
-        40,
+        35,
         1,
         [
           "Plain",
           "Butter"
-        ]
+        ],
+        {
+          "Butter": 40
+        }
       ],
       [
         "Plain / Bt. Lachha Paratha",
@@ -581,12 +569,15 @@ export const MENU = [
       [
         "Plain / Bt. Naan",
         "Per piece",
-        90,
+        70,
         1,
         [
           "Plain",
           "Butter"
-        ]
+        ],
+        {
+          "Butter": 90
+        }
       ],
       [
         "Aloo Paratha With Curd",
